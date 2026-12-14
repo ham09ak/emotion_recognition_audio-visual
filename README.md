@@ -43,3 +43,23 @@ Averaged results of the 6 individual evaluations.
 Activation             |  Valence
 :-------------------------:|:-------------------------:
 <img src="images/mm_confusion_matrix_activation.jpg" width="100%">  |  <img src="images/mm_confusion_matrix_valence.jpg" width="100%">
+
+## Repository layout
+
+```text
+src/create_multimodal_dataframe.py                 Dataframe preparation
+src/prep-training-evaluation_speaker_audiovisual.py Training and evaluation
+images/                                             Architecture and results
+requirements.txt                                    Pinned Python dependencies
+```
+
+## Running the scripts
+
+Use the Python version and dependencies listed in `requirements.txt`. Both
+scripts accept command-line arguments; run them with `--help` to see the
+available options. The training/evaluation script requires a dataset file and
+a label type (`LABEL`, `ACTIVATION`, or `VALENCE`), for example:
+
+```bash
+python src/prep-training-evaluation_speaker_audiovisual.py --help
+```
